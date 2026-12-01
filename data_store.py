@@ -1,4 +1,4 @@
-# LIST: Store multiple product records
+# LIST: Store multiple product records upload
 
 products_dic = [
     {
